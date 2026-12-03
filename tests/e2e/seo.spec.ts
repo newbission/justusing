@@ -22,6 +22,26 @@ test('홈에 사이트 정보가 있다', async ({ page }) => {
   expect(site?.name).toBe('justusing');
 });
 
+test('두 언어의 홈 검색 제목과 설명에 할 수 있는 작업이 드러난다', async ({ page }) => {
+  for (const [path, title, task] of [
+    ['/', /무료.*PDF.*업로드 없이/, '200KB'],
+    ['/en/', /free.*PDF.*no uploads/i, '200 KB'],
+  ] as const) {
+    await page.goto(path);
+    await expect(page).toHaveTitle(title);
+    const description = await page.locator('meta[name="description"]').getAttribute('content');
+    expect(description).toContain(task);
+    await expect(page.locator('meta[property="og:title"]')).toHaveAttribute(
+      'content',
+      await page.title(),
+    );
+    await expect(page.locator('meta[property="og:description"]')).toHaveAttribute(
+      'content',
+      description!,
+    );
+  }
+});
+
 test('도구 페이지의 FAQ 데이터가 화면의 질문과 같다', async ({ page }) => {
   await page.goto('/pdf/merge/');
   const faq = (await jsonLd(page)).find((data) => data['@type'] === 'FAQPage');

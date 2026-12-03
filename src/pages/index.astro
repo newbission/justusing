@@ -34,7 +34,7 @@ const jsonLd = {
 };
 ---
 
-<BaseLayout>
+<BaseLayout title={text.title}>
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   <RailShell>
     <div class="home">

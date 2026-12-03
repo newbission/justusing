@@ -32,14 +32,18 @@ export const siteConfig = {
   domain: 'justus.ing',
   /** 공개 소스 코드 저장소. 방문자가 파일을 어떻게 다루는지 직접 확인할 수 있게 알린다 */
   sourceUrl: 'https://github.com/newbission/justusing',
-  /** 언어별 사이트 설명(검색 결과·홈)과 홈 화면 큰 제목. 언어 목록은 src/i18n/locales.ts */
+  /** 언어별 홈 검색 제목·사이트 설명과 화면 큰 제목. 언어 목록은 src/i18n/locales.ts */
   text: {
     ko: {
-      description: '파일을 업로드하지 않고 브라우저 안에서 바로 처리하는 무료 도구 모음',
+      title: '무료 PDF·이미지·동영상 도구 - 파일 업로드 없이',
+      description:
+        'PDF를 하나로 합치고, 사진을 200KB 이하로 줄이고, 동영상에서 소리만 저장하세요. 가입이나 설치 없이 브라우저에서 처리하고 결과를 내 기기에 저장합니다.',
       tagline: '파일 작업은 가볍게. 내 파일은 내 기기에.',
     },
     en: {
-      description: 'Free file tools that work right in your browser, without uploading your files',
+      title: 'Free PDF, image and video tools with no uploads',
+      description:
+        'Merge PDFs, shrink a photo to 200 KB or extract audio from a video. Your files stay on your device, and you can start without installing an app or creating an account.',
       tagline: 'Quick file tasks. Your files stay with you.',
     },
   },

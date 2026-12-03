@@ -13,16 +13,16 @@ export default defineTool({
     ko: {
       name: '동영상 소리 추출',
       summary: '동영상의 소리만 M4A·WAV 파일로 뽑습니다',
-      title: '동영상 소리 추출 - MP4에서 음성만 M4A·WAV로, 음질 그대로, 업로드 없이',
+      title: '동영상에서 음성 추출 - 원본 소리 꺼내기·WAV 저장',
       description:
-        '동영상에서 소리만 꺼내 M4A·MP3 등 원래 형식 그대로(다시 인코딩 없이 음질 그대로) 또는 WAV·M4A로 저장합니다. 강의·회의 녹화의 음성만 들을 때, 동영상은 서버에 올라가지 않습니다.',
+        '강의나 회의 영상에서 소리만 파일로 받습니다. 원본이 AAC면 M4A, MP3면 MP3로 다시 인코딩하지 않고 꺼낼 수 있습니다. 편집용 WAV로도 저장할 수 있습니다.',
     },
     en: {
       name: 'Extract Audio from Video',
       summary: 'Save the sound of a video as M4A or WAV',
-      title: 'Extract audio from video - Save MP4 sound as M4A or WAV without uploading',
+      title: 'Extract audio from a video in its original format or as WAV',
       description:
-        'Take the sound out of a video and save it in its original format such as M4A or MP3 (no re-encoding, same quality), or as WAV or M4A. Handy for listening to lectures and meetings, and your video is never uploaded.',
+        'Save the audio from a lecture or meeting recording. Keep AAC as M4A or MP3 as MP3 without re-encoding, or choose WAV for editing.',
     },
   },
   related: ['video/trim', 'video/compress'],

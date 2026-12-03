@@ -8,16 +8,16 @@ export default defineTool({
     ko: {
       name: '동영상 자르기',
       summary: '앞뒤를 잘라 원하는 구간만 남깁니다',
-      title: '동영상 자르기 - MP4 앞뒤 자르기, 화질 그대로 빠르게, 업로드 없이',
+      title: '동영상 자르기 - 앞뒤를 잘라 원하는 구간만 저장',
       description:
-        '동영상의 앞뒤를 잘라 원하는 구간만 남깁니다. 다시 인코딩하지 않아 화질 그대로 몇 초 만에 자르거나, 고른 장면에서 정확히 자를 수 있습니다. MP4·MOV·WebM·MKV, 동영상은 서버에 올라가지 않습니다.',
+        'MP4·MOV·WebM·MKV에서 남길 구간을 고르세요. 원래 화질을 유지하는 빠른 자르기와 선택한 장면에서 정확히 시작하는 자르기 중 고를 수 있습니다.',
     },
     en: {
       name: 'Trim Video',
       summary: 'Cut the start and end to keep one part',
-      title: 'Trim video - Cut MP4 start and end fast without losing quality, in your browser',
+      title: 'Trim a video to keep just the clip you need',
       description:
-        'Cut the start and end of a video to keep just the part you want. Trim in seconds without re-encoding and without losing quality, or cut precisely at the frame you choose. Works with MP4, MOV, WebM and MKV, and your video is never uploaded.',
+        'Set the start and end of an MP4, MOV, WebM or MKV clip. Use the fast cut to keep the original quality, or choose a precise cut to start on a specific frame.',
     },
   },
   related: ['video/compress', 'video/extract-audio'],

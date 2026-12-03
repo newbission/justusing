@@ -8,16 +8,16 @@ export default defineTool({
     ko: {
       name: '이미지를 PDF로',
       summary: '사진·스캔 이미지를 PDF 하나로 묶습니다',
-      title: 'JPG·PNG 이미지를 PDF로 변환 - 업로드 없이 브라우저에서',
+      title: '사진을 PDF로 변환 - JPG·PNG·HEIC 여러 장을 한 파일로',
       description:
-        'JPG·PNG 사진과 스캔 이미지를 원하는 순서대로 PDF 하나로 만듭니다. 모든 처리는 브라우저 안에서 이루어집니다.',
+        '휴대폰으로 찍은 서류를 원하는 순서로 묶어 한 장당 한 쪽인 PDF를 만듭니다. A4나 Letter 용지를 고르거나 각 사진 크기에 맞춰 저장하세요.',
     },
     en: {
       name: 'Image to PDF',
       summary: 'Turn photos and scans into one PDF',
-      title: 'JPG/PNG to PDF - Convert images to a PDF in your browser',
+      title: 'Convert JPG, PNG or HEIC photos into one PDF',
       description:
-        'Turn JPG and PNG photos or scans into one PDF, in the order you choose. Everything happens inside your browser.',
+        'Turn photos or scans into a single PDF with one image per page. Reorder the pictures, then choose A4, Letter or a page size that fits each image.',
     },
   },
   related: ['pdf/to-image', 'pdf/merge'],

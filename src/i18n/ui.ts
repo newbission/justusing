@@ -162,9 +162,9 @@ const ko = {
     priceCurrency: 'KRW',
   },
   guide: {
-    indexTitle: '가이드',
+    indexTitle: 'PDF·사진·동영상·CSV 파일 작업 가이드',
     indexDescription:
-      'PDF·이미지·CSV 파일을 다루는 방법을 단계별로 설명합니다. 설치·업로드 없이 브라우저에서 바로 따라 할 수 있습니다.',
+      'PDF를 합치는 법, 사진 용량을 맞추는 법, 엑셀에서 깨진 한글을 고치는 법을 예시로 살펴보세요. 각 가이드에서 무료 도구를 열어 내 파일로 따라 할 수 있습니다.',
     published: (date: string) => `${date} 작성`,
     updated: (date: string) => `${date} 고침`,
     tryTool: '이 글의 도구',
@@ -506,9 +506,9 @@ const en: Ui = {
     priceCurrency: 'USD',
   },
   guide: {
-    indexTitle: 'Guides',
+    indexTitle: 'How-to guides for PDFs, photos, videos and CSV files',
     indexDescription:
-      'Step-by-step guides for working with PDFs, images and CSV files. Follow along right in your browser, with nothing to install or upload.',
+      'Learn how to merge PDFs, fit a photo under a file size limit or fix garbled text in Excel. Each guide links to a free tool so you can try the steps on your own files.',
     published: (date: string) => `Published ${date}`,
     updated: (date: string) => `Updated ${date}`,
     tryTool: 'Tool for this guide',

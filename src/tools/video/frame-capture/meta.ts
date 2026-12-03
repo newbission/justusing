@@ -8,16 +8,16 @@ export default defineTool({
     ko: {
       name: '동영상 장면 캡처',
       summary: '동영상 장면을 JPG·PNG 사진으로 저장합니다',
-      title: '동영상 장면 캡처 - 원하는 장면을 사진으로, 1초마다 여러 장, 업로드 없이',
+      title: '동영상 장면 캡처 - 한 장만 저장하거나 일정 간격으로 추출',
       description:
-        '동영상을 재생하며 원하는 장면을 원래 화질의 JPG·PNG로 저장하거나, 1초마다처럼 일정 간격으로 여러 장을 뽑아 ZIP으로 받습니다. 동영상은 서버에 올라가지 않습니다.',
+        '재생 막대 없이 동영상의 원래 크기로 장면을 저장하세요. 한 장은 JPG나 PNG로, 지정한 구간에서 1초마다 뽑은 여러 장은 ZIP으로 받을 수 있습니다.',
     },
     en: {
       name: 'Video Frame Capture',
       summary: 'Save video frames as JPG or PNG images',
-      title: 'Video frame capture - Save stills from a video in your browser',
+      title: 'Save a video frame as JPG or PNG, or capture at intervals',
       description:
-        'Play a video and save the frame you want as a full-resolution JPG or PNG, or grab frames at a fixed interval such as every second and download them as a ZIP. Your video is never uploaded.',
+        'Save one full-resolution still without playback controls, or capture frames at intervals such as every second and download the sequence as a ZIP.',
     },
   },
   related: ['video/to-gif', 'image/crop'],

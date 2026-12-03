@@ -1,13 +1,13 @@
 ---
-title: How to get a photo under 200 KB or 1 MB (upload size limits)
-description: 'When a form only accepts photos "under 200 KB" or "under 1 MB", how to lower quality and size so the photo still looks clean, the two ways of counting KB, and what to watch out for.'
+title: How to shrink a photo to 200 KB or 1 MB
+description: Does the form specify both a file size and pixel dimensions? Compare two versions of the same photo to see when to keep the dimensions and when resizing gives a clearer result.
 tool: image/target-size
 published: 2026-10-23
-updated: 2026-10-24
+updated: 2026-12-03
 order: 28
 ---
 
-Online government forms, job applications and school submissions often say "photos must be 200 KB or less" or "attachments up to 1 MB". A phone photo today is 3–8 MB, so it will not go through as it is. Rather than compressing again and again, it is cleaner to know what decides the file size and fit it in one go.
+If a form asks for a photo under 200 KB, check whether it also specifies pixel dimensions. When those dimensions are fixed, adjust the image quality first. When only the file size matters, you can also resize the photo. The side-by-side example below shows how different two photos can look at the same file size.
 
 ## Steps
 

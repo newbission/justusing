@@ -1,13 +1,13 @@
 ---
-title: How to merge PDF files into one
-description: Combine several PDF files into one in the order you want. Reordering files and pages, leaving out pages, and merging password-protected PDFs.
+title: How to merge PDFs in order and leave out unwanted pages
+description: Need to submit a form and its supporting documents as one PDF? Follow a report-and-appendix example to reorder files, skip blank pages and preview the result before saving.
 tool: pdf/merge
 published: 2026-10-15
-updated: 2026-10-19
+updated: 2026-12-03
 order: 4
 ---
 
-Applications, supporting documents and reports often have to be sent as a single PDF. Attaching each file separately is a hassle for the reader, and some upload systems take only one file. This guide shows how to merge PDF files into one, in the order you want.
+When a form accepts just one PDF, put the application first and its supporting documents after it. You can leave out a blank page without changing the original file. The example below joins a four-page report and a two-page appendix so you can see exactly where each page ends up.
 
 ## Steps
 
