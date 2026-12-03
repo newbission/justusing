@@ -1,6 +1,9 @@
 ---
 title: How to turn phone photos of documents into one PDF
 description: No scanner? Photograph forms, receipts or homework with your phone and turn them into one PDF ready to submit. Tips for clear photos, choosing page size and margins, page order, and what to do when the file is too big.
+preview:
+  src: ../../../assets/guides/en/photos-to-pdf/page-sizes.png
+  alt: A document photo saved as PDF pages with different page sizes
 tool: pdf/from-image
 published: 2026-10-18
 updated: 2026-10-23

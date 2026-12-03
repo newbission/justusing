@@ -1,6 +1,9 @@
 ---
 title: 움짤(GIF) 용량 줄이는 요령 - 폭·초당 장면 수·색 수가 하는 일
 description: 동영상으로 만든 GIF가 왜 동영상보다 수십 배 큰지, 폭·초당 장면 수·구간·색 수 중 무엇을 먼저 줄여야 화질을 덜 잃는지 실제 결과 용량으로 설명합니다. 움직이는 WebP와의 차이도 다룹니다.
+preview:
+  src: ../../../assets/guides/ko/reduce-gif-size/compare.png
+  alt: 같은 동영상을 서로 다른 크기와 프레임 수로 GIF 변환한 비교
 tool: video/to-gif
 published: 2026-10-24
 order: 29

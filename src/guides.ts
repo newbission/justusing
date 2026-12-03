@@ -6,6 +6,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import { LOCALES, type Locale } from './i18n/locales';
 import { isCategoryId, type CategoryId, type SectionText } from './tools/categories';
 import { getTool, sectionsInCategory, visibleCategories } from './tools/registry';
+import { searchPreview } from './search-preview';
 
 export type Guide = CollectionEntry<'guides'>;
 
@@ -56,6 +57,20 @@ export const guidePaths = () => guideSlugs.map((slug) => ({ params: { slug }, pr
 /** 이 도구를 안내하는 가이드들 (도구 페이지 아래에 단다) */
 export function guidesForTool(toolId: string, locale: Locale): Guide[] {
   return guidesIn(locale).filter((guide) => guide.data.tool === toolId);
+}
+
+/** 목록의 대표 작업을 고른다. 가이드 전체 목록은 사진을 PDF로 묶는 예시를 쓴다. */
+const categoryExamples: Record<CategoryId, string> = {
+  pdf: 'merge-pdf',
+  image: 'remove-background',
+  video: 'compress-video',
+  text: 'fix-csv-encoding',
+};
+
+export function listSearchPreview(locale: Locale, category?: CategoryId) {
+  const slug = category ? categoryExamples[category] : 'photos-to-pdf';
+  const artwork = guidesIn(locale).find((guide) => slugOf(guide) === slug)?.data.preview;
+  return artwork && searchPreview(artwork);
 }
 
 /** 가이드가 안내하는 도구의 카테고리 */

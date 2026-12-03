@@ -1,6 +1,9 @@
 ---
 title: 여러 PDF를 순서대로 합치고 빈 페이지를 빼는 법
 description: 지원서와 증빙 서류를 PDF 하나로 내야 하나요? 보고서와 부록을 예로 들어 파일 순서를 정하고, 빈 쪽을 빼고, 저장 전 미리보기로 확인하는 방법을 보여드립니다.
+preview:
+  src: ../../../assets/guides/ko/merge-pdf/merged.png
+  alt: 보고서 네 쪽과 부록 두 쪽을 하나로 합친 PDF의 쪽 순서
 tool: pdf/merge
 published: 2026-10-15
 updated: 2026-12-03

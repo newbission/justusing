@@ -1,6 +1,9 @@
 ---
 title: How to reduce PDF file size (without uploading)
 description: Make a PDF small enough for email or upload limits. Why PDFs get big, which level to choose, and what to do when a PDF will not shrink.
+preview:
+  src: ../../../assets/guides/en/compress-pdf/levels.png
+  alt: A landscape in a PDF before and after three levels of compression
 tool: pdf/compress
 published: 2026-10-15
 updated: 2026-10-19

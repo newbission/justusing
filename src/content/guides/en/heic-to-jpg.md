@@ -1,6 +1,9 @@
 ---
 title: How to convert iPhone HEIC photos to JPG
 description: Why iPhone photos will not open on Windows or upload forms, how to convert HEIC to JPG, the iPhone settings that take or transfer photos as JPG, and what is lost in conversion (photo information, Live Photos, HDR).
+preview:
+  src: ../../../assets/guides/en/heic-to-jpg/upright.png
+  alt: A sideways HEIC landscape and the upright JPG produced by conversion
 tool: image/heic-to-jpg
 published: 2026-10-23
 updated: 2026-10-24

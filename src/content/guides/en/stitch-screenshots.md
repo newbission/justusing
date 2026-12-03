@@ -1,6 +1,9 @@
 ---
 title: How to stitch long screenshots into one image
 description: When you capture a chat or a long page in several screenshots, here is how to join them into one long image. Learn how overlapping parts are removed, how to take screenshots that join well, and which format to choose or when to split.
+preview:
+  src: ../../../../public/guide-motion/en/stitch-screenshots/stitched-still.webp
+  alt: Overlapping chat screenshots stitched into a single continuous conversation
 tool: image/stitch
 published: 2026-10-22
 updated: 2026-10-23

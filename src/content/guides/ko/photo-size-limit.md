@@ -1,6 +1,9 @@
 ---
 title: 사진을 200KB·1MB 이하로 줄이는 법
 description: 제출처에서 사진 용량과 픽셀 크기를 모두 지정했다면 무엇부터 줄여야 할까요? 같은 사진을 압축한 두 결과를 보고, 크기를 유지할 때와 해상도도 줄일 때를 구분해 보세요.
+preview:
+  src: ../../../assets/guides/ko/photo-size-limit/compare.png
+  alt: 같은 사진을 해상도와 화질을 달리해 같은 파일 용량으로 줄인 비교
 tool: image/target-size
 published: 2026-10-23
 updated: 2026-12-03

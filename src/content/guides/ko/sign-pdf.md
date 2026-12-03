@@ -1,6 +1,9 @@
 ---
 title: PDF에 서명 넣는 방법 (프린터 없이)
 description: 계약서·동의서 PDF에 손글씨 서명을 넣는 방법. 마우스·손가락으로 서명 그리기, 종이 서명 사진 쓰기, 여러 쪽에 넣기와 전자서명과의 차이를 설명합니다.
+preview:
+  src: ../../../assets/guides/ko/sign-pdf/signed.png
+  alt: 견본 PDF 보고서의 작성자 칸에 손글씨 서명을 넣은 결과
 tool: pdf/sign
 published: 2026-10-15
 updated: 2026-10-19

@@ -2,6 +2,9 @@
 title: Why CSV files show garbled text in Excel, and how to fix it
 description: Does your CSV show José as JosÃ© in Excel? Learn what UTF-8, Windows-1252 and the BOM are, how Excel decides how to read a CSV, and how to fix the file or open it correctly in Excel.
 tool: text/csv-encoding
+preview:
+  src: ../../../assets/guides/en/fix-csv-encoding/before-after.png
+  alt: CSV names and cities with garbled accents and the same values after fixing the encoding
 published: 2026-10-23
 order: 28
 ---

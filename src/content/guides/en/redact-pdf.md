@@ -1,6 +1,9 @@
 ---
 title: How to redact a PDF, and why black boxes are not enough
 description: Drawing a black rectangle over names, ID numbers or phone numbers in a PDF leaves the text underneath in the file. How to remove covered text for good, and how to check it.
+preview:
+  src: ../../../assets/guides/en/redact-pdf/before-after.png
+  alt: A sample document before and after redacting three fields with black boxes
 tool: pdf/redact
 published: 2026-10-15
 updated: 2026-10-19

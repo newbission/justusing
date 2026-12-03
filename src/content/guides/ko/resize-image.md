@@ -1,6 +1,9 @@
 ---
 title: 이미지 크기(픽셀) 바꾸는 방법
 description: 사진의 가로·세로 크기를 비율이나 픽셀로 바꾸는 방법. 여러 장을 같은 크기로 맞추는 법, 비율 유지와 정확한 크기의 차이, 용량과의 관계를 설명합니다.
+preview:
+  src: ../../../assets/guides/ko/resize-image/sizes.png
+  alt: 원본 풍경 사진과 가로·세로를 같은 비율로 줄인 두 결과
 tool: image/resize
 published: 2026-10-15
 updated: 2026-10-24

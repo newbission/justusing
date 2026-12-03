@@ -1,6 +1,9 @@
 ---
 title: How to shrink a photo to 200 KB or 1 MB
 description: Does the form specify both a file size and pixel dimensions? Compare two versions of the same photo to see when to keep the dimensions and when resizing gives a clearer result.
+preview:
+  src: ../../../assets/guides/en/photo-size-limit/compare.png
+  alt: Two versions of the same photo meeting a file size limit at different resolutions
 tool: image/target-size
 published: 2026-10-23
 updated: 2026-12-03

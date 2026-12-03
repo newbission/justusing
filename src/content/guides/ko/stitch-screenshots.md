@@ -1,6 +1,9 @@
 ---
 title: 긴 화면 캡처를 한 장으로 이어 붙이는 방법
 description: 메신저 대화나 긴 글을 여러 장으로 캡처했을 때 한 장의 긴 이미지로 잇는 방법입니다. 겹친 부분이 어떻게 지워지는지, 잘 이어지게 캡처하는 요령, 저장 형식과 나누어 저장하는 기준을 설명합니다.
+preview:
+  src: ../../../../public/guide-motion/ko/stitch-screenshots/stitched-still.webp
+  alt: 겹치는 부분을 제거하고 하나로 이어 붙인 대화 화면
 tool: image/stitch
 published: 2026-10-22
 updated: 2026-10-23

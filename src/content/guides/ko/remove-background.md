@@ -1,6 +1,9 @@
 ---
 title: 사진 배경을 지우고 가장자리를 다듬는 법
 description: 상품 사진에 흰 배경이 필요하거나 발표 자료에 넣을 투명 PNG가 필요할 때 쓰는 방법입니다. 머그잔 손잡이 안에 남은 배경을 지운 실제 결과를 보며 따라 해 보세요.
+preview:
+  src: ../../../assets/guides/ko/remove-background/result.png
+  alt: 머그잔 원본 사진과 배경을 투명하게 지운 결과
 tool: image/remove-bg
 published: 2026-10-23
 updated: 2026-12-03

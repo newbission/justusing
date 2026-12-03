@@ -53,6 +53,7 @@ const ko = {
     after: '100KB 이하로',
     exampleAlt: '초록 잎이 난 테라코타 화분의 원본 사진',
     resultAlt: '용량 맞추기로 100KB 이하로 줄인 같은 화분 사진',
+    previewAlt: '화분·꽃·해안 사진 세 장이 한 PDF의 페이지가 된 모습',
     sampleNote: (name: string) => `${name}으로 줄인 사진이에요. 줄어드는 정도는 사진마다 달라요.`,
     photoCredit: '사진: Patrick Pahlke / Unsplash',
     quickTitle: '이렇게 바뀝니다.',
@@ -395,6 +396,7 @@ const en: Ui = {
     after: 'Under 100 KB',
     exampleAlt: 'Original photograph of an aloe plant in a terracotta pot',
     resultAlt: 'The same plant photo reduced to under 100 KB with our tool',
+    previewAlt: 'Photos of a plant, flowers, and the coast combined into pages of one PDF',
     sampleNote: (name: string) =>
       `We shrank this photo with ${name}. How much you save depends on the photo.`,
     photoCredit: 'Photo: Patrick Pahlke / Unsplash',

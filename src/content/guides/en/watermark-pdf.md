@@ -1,6 +1,9 @@
 ---
 title: How to add a watermark to a PDF (Confidential, Copy)
 description: Put a text watermark such as "CONFIDENTIAL" or "COPY" on every page of a PDF. Choosing a font, centered versus repeated layouts, and how to make a watermark harder to remove.
+preview:
+  src: ../../../assets/guides/en/watermark-pdf/layouts.png
+  alt: A sample PDF with a single watermark and with a repeating watermark
 tool: pdf/watermark
 published: 2026-10-15
 updated: 2026-10-19

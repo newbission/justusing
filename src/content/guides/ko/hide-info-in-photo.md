@@ -1,6 +1,9 @@
 ---
 title: 사진 속 개인정보 가리는 방법 (모자이크·흐림·검게 칠하기 고르기)
 description: 사진에 찍힌 번호판·전화번호·얼굴을 가릴 때 모자이크·흐림·검게 칠하기 중 무엇을 골라야 하는지, 흐림과 작은 모자이크가 왜 되살려질 수 있는지, 가린 사진을 올리기 전에 확인할 것을 설명합니다.
+preview:
+  src: ../../../assets/guides/ko/hide-info-in-photo/compare.png
+  alt: 같은 번호판에 모자이크와 흐림, 단색 가리기를 적용한 결과
 tool: image/mosaic
 published: 2026-10-23
 updated: 2026-10-24

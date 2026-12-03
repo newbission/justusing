@@ -1,6 +1,9 @@
 ---
 title: How to remove a photo background and clean up the edges
 description: See how to clear the background inside a mug handle, then save the same cutout as a transparent PNG for slides or a white-background JPG for a product listing.
+preview:
+  src: ../../../assets/guides/en/remove-background/result.png
+  alt: An original mug photo beside the cutout with a transparent background
 tool: image/remove-bg
 published: 2026-10-23
 updated: 2026-12-03

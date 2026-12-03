@@ -1,6 +1,9 @@
 ---
 title: How to straighten a photo and crop it to any aspect ratio
 description: How to level a tilted photo and crop it to the ratio of where you post it, such as 1:1, 4:5 or 16:9. Learn why straightening trims the edges, why some photos appear sideways, and how to choose a ratio.
+preview:
+  src: ../../../../public/guide-motion/en/crop-rotate-photo/straightened-still.webp
+  alt: A tilted seascape straightened and cropped to a portrait frame
 tool: image/crop
 published: 2026-10-23
 order: 26

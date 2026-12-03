@@ -1,6 +1,9 @@
 ---
 title: 아이폰 HEIC 사진을 JPG로 바꾸는 방법
 description: 아이폰 사진이 윈도우나 제출 사이트에서 열리지 않는 이유와 HEIC를 JPG로 바꾸는 방법, 처음부터 JPG로 찍거나 옮기는 아이폰 설정, 바꿀 때 사라지는 것(촬영 정보·라이브 포토·HDR)을 설명합니다.
+preview:
+  src: ../../../assets/guides/ko/heic-to-jpg/upright.png
+  alt: 옆으로 저장된 HEIC 풍경 사진과 올바른 방향으로 변환된 JPG
 tool: image/heic-to-jpg
 published: 2026-10-23
 updated: 2026-10-24

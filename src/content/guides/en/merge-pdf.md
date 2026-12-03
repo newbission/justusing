@@ -1,6 +1,9 @@
 ---
 title: How to merge PDFs in order and leave out unwanted pages
 description: Need to submit a form and its supporting documents as one PDF? Follow a report-and-appendix example to reorder files, skip blank pages and preview the result before saving.
+preview:
+  src: ../../../assets/guides/en/merge-pdf/merged.png
+  alt: Six pages in order after merging a four-page report with its two-page appendix
 tool: pdf/merge
 published: 2026-10-15
 updated: 2026-12-03
