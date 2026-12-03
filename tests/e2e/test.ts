@@ -33,6 +33,17 @@ export function cspViolations(page: Page): CspViolation[] {
 export const AD_HOSTS = /googlesyndication|doubleclick|adtrafficquality|googletagservices/;
 
 export const test = base.extend({
+  context: async ({ context }, use) => {
+    // WebKit은 운영 주소로 로컬 빌드를 연다. 새 탭에서도 실제 비콘·수집 서버에 요청하지 않는다.
+    await context.route(/^https:\/\/(?:static\.)?cloudflareinsights\.com\//, (route) =>
+      route.fulfill({
+        contentType: 'application/javascript',
+        headers: { 'access-control-allow-origin': '*' },
+        body: '',
+      }),
+    );
+    await use(context);
+  },
   page: async ({ page, baseURL }, use) => {
     await page.route(AD_HOSTS, (route) =>
       route.fulfill({ contentType: 'text/javascript', body: '' }),

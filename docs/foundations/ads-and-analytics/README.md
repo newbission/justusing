@@ -1,6 +1,6 @@
 # 광고와 방문 통계 (ads-and-analytics)
 
-쓴 날 2026-10-16 · 고친 날 2026-10-18
+쓴 날 2026-10-16 · 고친 날 2026-12-03
 
 - 범위: 광고 슬롯(위치·크기·배치 규칙), AdSense 스크립트·소유 확인·`ads.txt`, 광고 차단 감지와 안내 창,
   Cloudflare 방문 통계, 개인정보처리방침, E2E의 로컬 처리 검사
@@ -37,12 +37,12 @@
 | `src/components/AdsScript.astro`                                                   | AdSense 스크립트를 `<head>`에 넣고 CSP에 Google 주소와 `style-src-attr 'unsafe-inline'`을 허용. 광고 차단 감지             |
 | `src/components/AdblockNotice.astro`                                               | 광고 차단 안내 `<dialog>` (×·닫기·Esc·바깥 누르기, "껐어요, 새로 고침")                                                    |
 | `src/frame/activity.ts` → `src/frame/parent.ts` → `src/components/ToolFrame.astro` | frame이 내용 없는 `activity` 신호를 보내면 바깥이 `toolactivity` 이벤트를 낸다                                             |
-| `src/components/Analytics.astro`                                                   | Cloudflare Web Analytics 스크립트 + CSP 허용 (배포 빌드만)                                                                 |
+| `src/components/Analytics.astro`                                                   | Cloudflare Web Analytics 스크립트 + CSP 허용 (운영 주소에서만)                                                             |
 | `src/layouts/BaseLayout.astro`                                                     | AdSense 소유 확인 `<meta name="google-adsense-account">`, `Analytics`·`AdsScript`·`MobileAnchor`·`AdblockNotice`           |
 | `src/pages/ads.txt.ts`                                                             | `google.com, pub-…, DIRECT, f08c47fec0942fa0` (게시자 ID는 설정에서)                                                       |
 | `src/pages/privacy.astro`, `src/pages/en/privacy.astro`                            | 개인정보처리방침 (한눈에 보기·파일·모으는 정보·광고와 쿠키·브라우저에 저장하는 것·다른 회사·요청·변경·문의)                |
 | `tests/e2e/local-only.ts`                                                          | `expectLocalOnly(page, requests, baseURL)`와 바깥 페이지가 연결해도 되는 주소 `OUTER_ORIGINS`                              |
-| `tests/e2e/test.ts`                                                                | 모든 E2E의 `test`. 광고 주소(`AD_HOSTS`)를 빈 응답으로 바꿔 실제 광고 서버에 연결하지 않는다                               |
+| `tests/e2e/test.ts`                                                                | 모든 E2E의 `test`. 광고 주소와 Cloudflare 방문 통계 요청에 로컬 응답을 돌려준다                                            |
 
 ### 광고 자리
 
@@ -84,7 +84,9 @@
   `strict-dynamic` 권장). 정적 사이트라 nonce를 쓸 수 없고, 해시 + `strict-dynamic`은 우리 스크립트 전체를 브라우저별 지원에
   묶어 이번에는 바꾸지 않았다. 스크립트만 불러오는 지금은 CSP 오류가 없다
 - **통계는 Cloudflare Web Analytics** (PR #8, 2026-10-13): 쿠키가 없고 방문자를 식별하지 않아 동의 없이 넣는다.
-  대시보드의 자동 삽입은 Workers 배포에 들어오지 않아 코드에서 넣는다. 개발 서버에서는 넣지 않는다
+  대시보드에서 수동 설치를 선택하고 코드에서 넣는다.
+- 2026-12-03: 같은 정적 빌드를 배포와 로컬 미리보기에서 함께 쓴다. 브라우저에서 현재 주소가 설정에 있는 운영 주소인지
+  확인한 뒤에만 통계 스크립트를 불러온다. 운영 주소를 흉내 내는 브라우저 테스트에서는 통계 요청을 가로챈다.
 
 ### 주의할 점
 
@@ -115,6 +117,8 @@
 ## 4. 검증과 히스토리
 
 ### 자동 테스트
+
+- `tests/e2e/analytics.spec.ts`: 같은 배포 빌드를 여러 주소로 열어 운영 주소에서만 비콘을 요청하는지, 토큰이 맞는지, 도구 frame에는 비콘이 없는지 확인한다.
 
 - `tests/e2e/adblock.spec.ts`
   - 광고 스크립트는 바깥 페이지에만 있고 도구 frame에는 없다 (안내 창도 frame에 없음)

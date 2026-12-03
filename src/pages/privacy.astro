@@ -7,7 +7,7 @@ import DocLayout from '../layouts/DocLayout.astro';
 import { contactEmail, siteConfig } from '../site.config';
 
 /** 이 내용이 적용되기 시작한 날. 내용을 바꾸면 함께 바꾼다. */
-const effectiveDate = '2026년 10월 18일';
+const effectiveDate = '2026년 12월 3일';
 ---
 
 <DocLayout
@@ -36,8 +36,9 @@ const effectiveDate = '2026년 10월 18일';
   <h2>모으는 정보</h2>
   <h3>방문 통계</h3>
   <p>
-    어떤 페이지가 얼마나 쓰이는지 알기 위해 Cloudflare Web Analytics를 씁니다. 쿠키를 쓰지 않고
-    방문자를 구별하거나 따라다니지 않는 통계입니다. 모으는 정보는 다음과 같습니다.
+    공개 사이트에서 어떤 페이지가 얼마나 쓰이는지 Cloudflare Web Analytics로 집계합니다. 로컬
+    미리보기와 개발 중 자동 테스트는 집계에서 제외합니다. 쿠키를 쓰지 않고 방문자를 구별하거나
+    따라다니지 않는 통계입니다. 모으는 정보는 다음과 같습니다.
   </p>
   <ul>
     <li>방문한 페이지 주소와 그 페이지로 들어온 경로</li>
