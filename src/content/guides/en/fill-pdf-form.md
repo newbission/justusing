@@ -1,6 +1,9 @@
 ---
 title: How to fill in a PDF form and save it
 description: Fill the fields of a PDF application or contract without installing anything. Why some characters disappear, how to fix it, and how to flatten the form so others cannot change it.
+preview:
+  src: ../../../assets/guides/en/fill-pdf-form/filled.png
+  alt: A sample PDF with the form fields filled in and the consent box checked
 tool: pdf/fill-form
 published: 2026-10-15
 updated: 2026-10-19

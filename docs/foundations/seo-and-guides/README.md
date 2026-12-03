@@ -1,6 +1,6 @@
 # 검색과 가이드 글 (seo-and-guides)
 
-쓴 날 2026-10-16 · 고친 날 2026-10-23
+쓴 날 2026-10-16 · 고친 날 2026-12-03
 
 - 범위: 사이트맵·robots, `<head>` 검색 정보(설명·canonical·hreflang·Open Graph·소유 확인), 구조화 데이터(JSON-LD),
   가이드 글(`/guide/`), 글 페이지(소개·안전한 이유·이용약관·문의. 개인정보처리방침은 [광고와 통계](../ads-and-analytics/README.md))
@@ -19,33 +19,37 @@
   글 위아래에 도구 링크가 있고, 도구 페이지에는 "관련 가이드"가 저절로 붙는다
 - 소개·방침·약관·문의 페이지는 광고 심사가 요구하는 페이지라 모든 페이지 바닥글에서 갈 수 있다
 
+홈과 카테고리의 제목에는 할 수 있는 작업을 적고 설명에는 구체적인 예를 든다. 도구 페이지는 결과와 사용 조건을,
+가이드 글은 읽으면 해결되는 질문과 실제 예시를 앞에 둔다. 홈의 한·영 검색 제목은 `site.config.ts`,
+도구의 검색 문구는 해당 `meta.ts`에서 관리한다. 검색어에 따라 Google이 본문에서 다른 설명을 고를 수 있다.
+
 ## 2. 어떻게 만드는지
 
 ### 파일
 
-| 파일                                                                                        | 역할                                                                                                                                                                                                   |
-| ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `src/pages/sitemap.xml.ts`                                                                  | 홈·카테고리·live 도구·가이드 목록·카테고리 가이드·가이드 글·소개·방침·약관·문의를 모든 언어 주소로                                                                                                     |
-| `src/pages/robots.txt.ts`                                                                   | 모두 허용 + 사이트맵 주소 (도메인은 설정에서)                                                                                                                                                          |
-| `src/layouts/BaseLayout.astro`                                                              | `<title>`(`제목 - 사이트명`), description, canonical, `hreflang`(모든 언어 + `x-default` 한국어), 네이버·AdSense 확인 태그, OG(`og:locale`, `/og.png` 1200×630), `twitter:card`                        |
-| `src/pages/index.astro`                                                                     | `WebSite`                                                                                                                                                                                              |
-| `src/components/Breadcrumb.astro`                                                           | `BreadcrumbList`                                                                                                                                                                                       |
-| `src/layouts/ToolLayout.astro`                                                              | `WebApplication` (무료, `UtilitiesApplication`, 가격 0)                                                                                                                                                |
-| `src/components/ToolFaq.astro`                                                              | `FAQPage` (화면의 공통 FAQ + 도구 FAQ와 같은 내용). `<details>`라 JavaScript 없이 열린다                                                                                                               |
-| `src/content.config.ts`                                                                     | 가이드 모음 스키마: `title`, `description`, `tool`, `published`, `updated?`, `order`                                                                                                                   |
-| `src/content/guides/<언어>/<주소>.md`                                                       | 가이드 글. 지금 dev에 22편 × 2언어                                                                                                                                                                     |
-| `src/guides.ts`                                                                             | `guidesIn()`, `guideSlugs`, `guidePaths()`, `guidesForTool()`, `guideCategories`, `guidesInCategory()`, `guideSectionsIn()`(도구 묶음별), 빌드 때 검사                                                 |
-| `src/pages/guide/index.astro`, `[category].astro`, `[slug].astro` (+ `src/pages/en/guide/`) | 목록(카테고리별 소제목 + 카드), 카테고리 가이드(`/guide/pdf/`, 도구 묶음별 소제목), 글(위 도구 링크, 본문, 아래 도구 버튼·다른 글, `Article` 구조화 데이터, 작성/수정 날짜). 카드는 `GuideCards.astro` |
-| `src/components/ToolGuides.astro`                                                           | 도구 페이지의 "관련 가이드" (없으면 안 그림)                                                                                                                                                           |
-| `src/components/GuideDialog.astro`                                                          | 도구 제목 아래 "가이드 보기": 누르면 그 도구의 첫 가이드를 받아 창으로 띄운다 (`data-doc-body` 안만, `data-dialog-skip` 줄은 뺌)                                                                       |
-| `src/assets/guides/<언어>/<주소>/`                                                          | 가이드 그림 (PNG·SVG). 마크다운에서 상대 경로로 부르면 빌드가 WebP로 바꾸고 가로·세로를 적는다                                                                                                         |
-| `public/guide-motion/<언어>/<주소>/`                                                        | 움직이는 가이드 그림 (`<이름>.webp` 애니메이션, `<이름>-still.webp` 멈춘 그림). 글이 `<picture>`로 부른다                                                                                              |
-| `scripts/guide-images/run-tools.mjs`, `render.py`                                           | 견본을 미리보기 사이트의 실제 도구에 넣어 결과를 받고(`.cache/guide-images/`), 잘라 붙여 그림을 그린다                                                                                                 |
-| `src/layouts/DocLayout.astro`                                                               | 글 페이지 틀 (위치 표시 → 제목 → 작은 글씨 → 배너 → 본문 → `after`)                                                                                                                                    |
-| `src/pages/about.astro`, `terms.astro`, `contact.astro` (+ `en/`)                           | 소개(사이트명·만든 이유·처리 방식·live 도구 목록·무료), 약관(시행일), 문의(`contactEmail`)                                                                                                             |
-| `src/pages/safety.astro` (+ `en/`)                                                          | 안전한 이유: 보통 온라인 도구와 비교표, 서버 없이 처리하는 원리, 광고 격리, 개발자 도구로 직접 확인하는 법, 공개 코드(`sourceUrl`), 약속할 수 없는 것                                                  |
-| `src/components/Header.astro`, `Footer.astro`                                               | 머리글·바닥글의 가이드 링크, 바닥글의 글 페이지 링크                                                                                                                                                   |
-| `public/og.png`                                                                             | 링크 미리보기 그림 (`scripts/make-brand-images.mjs`가 만든다)                                                                                                                                          |
+| 파일                                                                                        | 역할                                                                                                                                                                                                       |
+| ------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `src/pages/sitemap.xml.ts`                                                                  | 홈·카테고리·live 도구·가이드 목록·카테고리 가이드·가이드 글·소개·방침·약관·문의를 모든 언어 주소로                                                                                                         |
+| `src/pages/robots.txt.ts`                                                                   | 모두 허용 + 사이트맵 주소 (도메인은 설정에서)                                                                                                                                                              |
+| `src/layouts/BaseLayout.astro`                                                              | `<title>`(`제목 - 사이트명`), description, canonical, `hreflang`(모든 언어 + `x-default` 한국어), 네이버·AdSense 확인 태그, OG(언어·대표 이미지·크기·대체 텍스트), 큰 이미지 미리보기 허용, `twitter:card` |
+| `src/pages/index.astro`                                                                     | `WebSite`                                                                                                                                                                                                  |
+| `src/components/Breadcrumb.astro`                                                           | `BreadcrumbList`                                                                                                                                                                                           |
+| `src/layouts/ToolLayout.astro`                                                              | `WebApplication` (무료, `UtilitiesApplication`, 가격 0)                                                                                                                                                    |
+| `src/components/ToolFaq.astro`                                                              | `FAQPage` (화면의 공통 FAQ + 도구 FAQ와 같은 내용). `<details>`라 JavaScript 없이 열린다                                                                                                                   |
+| `src/content.config.ts`                                                                     | 가이드 모음 스키마: `title`, `description`, `preview?`(견본 이미지·언어별 대체 텍스트), `tool`, `published`, `updated?`, `order`                                                                           |
+| `src/content/guides/<언어>/<주소>.md`                                                       | 가이드 글. 지금 dev에 22편 × 2언어                                                                                                                                                                         |
+| `src/guides.ts`                                                                             | `guidesIn()`, `guideSlugs`, `guidePaths()`, `guidesForTool()`, `guideCategories`, `guidesInCategory()`, `guideSectionsIn()`(도구 묶음별), 빌드 때 검사                                                     |
+| `src/pages/guide/index.astro`, `[category].astro`, `[slug].astro` (+ `src/pages/en/guide/`) | 목록(카테고리별 소제목 + 카드), 카테고리 가이드(`/guide/pdf/`, 도구 묶음별 소제목), 글(위 도구 링크, 본문, 아래 도구 버튼·다른 글, `Article` 구조화 데이터, 작성/수정 날짜). 카드는 `GuideCards.astro`     |
+| `src/components/ToolGuides.astro`                                                           | 도구 페이지의 "관련 가이드" (없으면 안 그림)                                                                                                                                                               |
+| `src/components/GuideDialog.astro`                                                          | 도구 제목 아래 "가이드 보기": 누르면 그 도구의 첫 가이드를 받아 창으로 띄운다 (`data-doc-body` 안만, `data-dialog-skip` 줄은 뺌)                                                                           |
+| `src/assets/guides/<언어>/<주소>/`                                                          | 가이드 그림 (PNG·SVG). 마크다운에서 상대 경로로 부르면 빌드가 WebP로 바꾸고 가로·세로를 적는다                                                                                                             |
+| `public/guide-motion/<언어>/<주소>/`                                                        | 움직이는 가이드 그림 (`<이름>.webp` 애니메이션, `<이름>-still.webp` 멈춘 그림). 글이 `<picture>`로 부른다                                                                                                  |
+| `scripts/guide-images/run-tools.mjs`, `render.py`                                           | 견본을 미리보기 사이트의 실제 도구에 넣어 결과를 받고(`.cache/guide-images/`), 잘라 붙여 그림을 그린다                                                                                                     |
+| `src/layouts/DocLayout.astro`                                                               | 글 페이지 틀 (위치 표시 → 제목 → 작은 글씨 → 배너 → 본문 → `after`)                                                                                                                                        |
+| `src/pages/about.astro`, `terms.astro`, `contact.astro` (+ `en/`)                           | 소개(사이트명·만든 이유·처리 방식·live 도구 목록·무료), 약관(시행일), 문의(`contactEmail`)                                                                                                                 |
+| `src/pages/safety.astro` (+ `en/`)                                                          | 안전한 이유: 보통 온라인 도구와 비교표, 서버 없이 처리하는 원리, 광고 격리, 개발자 도구로 직접 확인하는 법, 공개 코드(`sourceUrl`), 약속할 수 없는 것                                                      |
+| `src/components/Header.astro`, `Footer.astro`                                               | 머리글·바닥글의 가이드 링크, 바닥글의 글 페이지 링크                                                                                                                                                       |
+| `public/og.png`                                                                             | 페이지별 견본을 지정하지 않았을 때 쓰는 기본 그림 (`scripts/make-brand-images.mjs`가 만든다)                                                                                                               |
 
 ### 가이드 글 목록 (`order` 순)
 
@@ -83,6 +87,16 @@
 - `tool`이 레지스트리의 **live** 도구가 아니면 멈춘다
 - 한 주소 이름에 모든 언어판이 없으면 멈춘다
 - 주소 이름이 카테고리 ID(`pdf`, `image`, `categories.ts`의 키)와 같으면 멈춘다. 카테고리 가이드 페이지(`/guide/pdf/`)와 같은 자리라서다 (2026-10-23)
+
+### 검색·링크 공유 미리보기
+
+홈은 견본 사진을 PDF로 묶은 실제 그림을 사용한다. 도구·가이드는 해당 작업 결과가 작은 화면에서도 보이는 그림을
+가이드 머리말의 `preview.src`와 `preview.alt`에 지정한다. 두 언어 모두 같은 작업을 보여 주고 그림 속 글자가 있으면
+각 언어의 그림을 쓴다. 카테고리와 가이드 목록은 `src/guides.ts`에서 주제를 대표하는 가이드를 지정한다.
+
+`src/search-preview.ts`가 빌드 중에 JPEG를 만들어 공개 주소와 크기를 제공한다. 가이드와 도구는 구조화 데이터의
+`image`에도 같은 주소를 넣는다. 사용자가 선택한 파일과 실행 중 미리보기는 참조하지 않는다. 검색결과의 썸네일은
+Google이 검색어와 페이지에 따라 선택한다. [Google 이미지 안내](https://developers.google.com/search/docs/appearance/google-images?hl=ko)
 
 ### 결정과 이유
 
@@ -185,7 +199,7 @@
   - 문의 페이지와 방침의 메일 주소가 같다
   - `ads.txt`와 소유 확인 태그가 같은 AdSense 게시자를 가리킨다
 - `tests/e2e/i18n.spec.ts`: `hreflang`, 사이트맵의 영어 페이지 (→ [다국어](../i18n/README.md))
-- `tests/e2e/brand.spec.ts`: 머리말이 아이콘과 `og:image`를 가리킨다
+- `tests/e2e/brand.spec.ts`: 머리말의 아이콘·대표 그림·언어별 대체 텍스트와 실제 이미지 크기를 검사한다
 
 ### 히스토리
 

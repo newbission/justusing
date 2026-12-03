@@ -10,11 +10,13 @@ import RailShell from '../components/RailShell.astro';
 import AdSlot from '../components/AdSlot.astro';
 import { localeOf, localizePath } from '../i18n/locales';
 import { ui } from '../i18n/ui';
+import type { SearchPreview } from '../search-preview';
 
 interface Props {
   title: string;
   /** 검색 결과에 나오는 설명 */
   description: string;
+  preview?: SearchPreview;
   /** 제목 아래 작은 글씨 (예: 시행일) */
   note?: string;
   /** 현재 위치. 없으면 홈 › 제목 */
@@ -29,7 +31,7 @@ const breadcrumb = Astro.props.breadcrumb ?? [
 ];
 ---
 
-<BaseLayout title={title} description={description}>
+<BaseLayout title={title} description={description} preview={Astro.props.preview}>
   <RailShell>
     <div class="doc-page">
       <Breadcrumb items={breadcrumb} />

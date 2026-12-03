@@ -1,6 +1,9 @@
 ---
 title: 사진·이미지 용량 줄이는 방법 (JPG·PNG)
 description: 휴대폰 사진이나 화면 캡처의 용량을 화질은 거의 그대로 두고 줄이는 방법. JPG와 PNG가 어떻게 다르게 줄어드는지, WebP는 언제 쓰는지 설명합니다.
+preview:
+  src: ../../../assets/guides/ko/compress-image/levels.png
+  alt: 풍경 사진에서 확대한 해 가장자리를 압축 전후로 비교한 그림
 tool: image/compress
 published: 2026-10-15
 updated: 2026-10-24

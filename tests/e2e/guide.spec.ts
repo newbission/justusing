@@ -9,7 +9,9 @@ test('머리글의 가이드에서 목록으로 가고, 글을 열어 도구로 
   await nav.getByRole('button', { name: '가이드', exact: true }).click();
   await nav.getByRole('link', { name: '가이드 전체 보기' }).click();
   await expect(page).toHaveURL(/\/guide\/$/);
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('가이드');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(
+    'PDF·사진·동영상·CSV 파일 작업 가이드',
+  );
 
   await page.getByRole('link', { name: /PDF 용량 줄이는 방법/ }).click();
   await expect(page).toHaveURL(/\/guide\/compress-pdf\/$/);
@@ -54,8 +56,8 @@ test('가이드 글에 글 정보가 있고 날짜가 화면과 같다', async (
   expect(article?.headline).toBe(await page.getByRole('heading', { level: 1 }).textContent());
   expect(article?.datePublished).toMatch(/^2026-10-15/);
   // 고친 글은 고친 날을 보인다
-  expect(article?.dateModified).toMatch(/^2026-10-19/);
-  await expect(page.getByText('2026년 10월 19일 고침')).toBeVisible();
+  expect(article?.dateModified).toMatch(/^2026-12-03/);
+  await expect(page.getByText('2026년 12월 3일 고침')).toBeVisible();
 });
 
 test('모든 가이드가 두 언어로 사이트맵에 있다', async ({ request, page }) => {

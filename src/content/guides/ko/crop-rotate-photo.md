@@ -1,6 +1,9 @@
 ---
 title: 사진 수평을 맞추고 원하는 비율로 자르는 방법
 description: 기울어진 사진의 수평을 바로잡고 1:1·4:5·16:9처럼 올릴 곳에 맞는 비율로 자르는 방법입니다. 기울기를 바꾸면 왜 가장자리가 잘리는지, 사진이 옆으로 누워 보이는 이유, 비율 고르는 기준을 설명합니다.
+preview:
+  src: ../../../../public/guide-motion/ko/crop-rotate-photo/straightened-still.webp
+  alt: 기울어진 바다 사진을 수평으로 맞추고 세로 비율로 자른 모습
 tool: image/crop
 published: 2026-10-23
 order: 26

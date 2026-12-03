@@ -1,6 +1,9 @@
 ---
 title: How to extract images from a PDF at original quality
 description: Save the photos and pictures inside a PDF as JPG or PNG files with no quality loss. How it differs from screenshots and saving whole pages, and when images cannot be extracted.
+preview:
+  src: ../../../assets/guides/en/extract-images-pdf/compare.png
+  alt: A photo rendered from a PDF page alongside the original image extracted from it
 tool: pdf/extract-images
 published: 2026-10-15
 updated: 2026-10-19

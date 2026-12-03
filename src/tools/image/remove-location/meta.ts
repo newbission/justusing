@@ -12,16 +12,16 @@ export default defineTool({
     ko: {
       name: '사진 위치 정보 지우기',
       summary: '사진의 GPS 위치와 EXIF 정보를 지웁니다',
-      title: '사진 위치 정보 지우기 - EXIF·GPS 삭제, 업로드 없이 브라우저에서',
+      title: '사진 위치 정보 지우기 - 화질 그대로 GPS·EXIF 삭제',
       description:
-        '사진에 담긴 촬영 위치(GPS)와 찍은 날짜·기기 같은 EXIF 정보를 지웁니다. 사진을 다시 저장하지 않아 화질이 그대로이고, 여러 장을 한 번에 지울 수 있습니다. 사진은 서버에 올라가지 않습니다.',
+        '사진에 기록된 촬영 위치를 확인하고 공유하기 전에 지우세요. 날짜와 기기 정보를 남기거나 함께 지울 수 있고, 여러 사진도 다시 압축하지 않고 처리합니다.',
     },
     en: {
       name: 'Remove Photo Location',
       summary: 'Strip GPS and EXIF data without re-saving',
-      title: 'Remove photo location - Delete EXIF and GPS data in your browser',
+      title: 'Remove GPS location from photos without recompressing',
       description:
-        'Remove the GPS location, date taken, device and other EXIF data from photos. The photo is not saved again, so the quality stays the same, and you can clean many at once. Your photos are never uploaded.',
+        'Check which photos contain GPS coordinates before sharing them. Remove the location and keep the date and camera details, or clear those details too.',
     },
   },
   related: ['image/compress', 'pdf/metadata'],

@@ -18,10 +18,13 @@ import result from '../assets/home/result.webp';
 import sample from '../assets/home/result.json';
 import sailboatClip from '../assets/home/sailboat-gif-preview.mp4?url';
 import sailboatPoster from '../assets/home/sailboat-gif-poster.webp';
+import albumArtwork from '../assets/home/showcase/album.webp';
+import { searchPreview } from '../search-preview';
 
 const locale = localeOf(Astro.url.pathname);
 const text = siteConfig.text[locale];
 const t = ui(locale).home;
+const preview = await searchPreview({ src: albumArtwork, alt: t.previewAlt });
 const href = (path: string) => localizePath(path, locale);
 const kb = (bytes: number) => `${(bytes / 1000).toFixed(1)} KB`;
 const jsonLd = {
@@ -30,11 +33,12 @@ const jsonLd = {
   name: siteConfig.name,
   url: new URL(href('/'), Astro.site).href,
   description: text.description,
+  image: preview.url,
   inLanguage: locale,
 };
 ---
 
-<BaseLayout>
+<BaseLayout title={text.title} {preview}>
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   <RailShell>
     <div class="home">

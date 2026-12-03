@@ -1,6 +1,9 @@
 ---
 title: How to reduce image file size (JPG and PNG)
 description: Shrink phone photos and screenshots while keeping them looking the same. How JPG and PNG shrink differently, and when to use WebP.
+preview:
+  src: ../../../assets/guides/en/compress-image/levels.png
+  alt: The edge of the sun in a landscape photo before and after compression
 tool: image/compress
 published: 2026-10-15
 updated: 2026-10-24

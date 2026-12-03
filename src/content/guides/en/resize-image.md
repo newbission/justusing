@@ -1,6 +1,9 @@
 ---
 title: How to resize an image (change its pixel size)
 description: Change the width and height of photos by percentage or in pixels. How to make many images the same size, the difference between keeping the aspect ratio and an exact size, and how size affects file size.
+preview:
+  src: ../../../assets/guides/en/resize-image/sizes.png
+  alt: An original landscape and two smaller copies with the same aspect ratio
 tool: image/resize
 published: 2026-10-15
 updated: 2026-10-24

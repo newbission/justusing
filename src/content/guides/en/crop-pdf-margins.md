@@ -1,6 +1,9 @@
 ---
 title: Crop PDF margins to read on a phone or tablet
 description: Trim the wide margins of papers and e-book PDFs so they are easier to read on a phone or tablet. All pages versus this page, why the cropped-out parts stay in the file, and what to watch out for when printing.
+preview:
+  src: ../../../assets/guides/en/crop-pdf-margins/before-after.png
+  alt: The same document before and after cropping its PDF margins
 tool: pdf/crop
 published: 2026-10-18
 updated: 2026-10-19

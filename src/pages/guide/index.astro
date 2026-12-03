@@ -6,7 +6,7 @@
 import DocLayout from '../../layouts/DocLayout.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import GuideCards from '../../components/GuideCards.astro';
-import { guideCategories, guidesInCategory } from '../../guides';
+import { guideCategories, guidesInCategory, listSearchPreview } from '../../guides';
 import { localeOf, localizePath } from '../../i18n/locales';
 import { ui } from '../../i18n/ui';
 import { CATEGORIES } from '../../tools/categories';
@@ -24,7 +24,11 @@ const categories = guideCategories.map((category) => {
 });
 ---
 
-<DocLayout title={t.indexTitle} description={t.indexDescription}>
+<DocLayout
+  title={t.indexTitle}
+  description={t.indexDescription}
+  preview={await listSearchPreview(locale)}
+>
   <p>{t.indexDescription}</p>
   {categories.map(({ category, title, link, guides }) => (
     <section class="category">

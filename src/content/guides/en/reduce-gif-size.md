@@ -1,6 +1,9 @@
 ---
 title: How to make GIFs smaller - What width, frame rate and colors do
 description: Why a GIF made from a video is dozens of times larger than the video, and which of width, frame rate, clip length and colors to reduce first to lose the least quality, with real file sizes. Also covers animated WebP.
+preview:
+  src: ../../../assets/guides/en/reduce-gif-size/compare.png
+  alt: The same video converted to GIF at different sizes and frame rates
 tool: video/to-gif
 published: 2026-10-24
 order: 29

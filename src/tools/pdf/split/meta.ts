@@ -8,16 +8,16 @@ export default defineTool({
     ko: {
       name: 'PDF 나누기',
       summary: '쪽 범위대로 여러 파일로 나눕니다',
-      title: 'PDF 나누기 - 페이지 범위별·한 장씩 분리, 무료·업로드 없이',
+      title: 'PDF 나누기 - 원하는 페이지만 추출하거나 한 장씩 분리',
       description:
-        'PDF를 페이지 범위별로 나누거나, 한 장씩 따로 저장하거나, 고른 페이지만 뽑아 새 PDF로 만듭니다. 여러 파일은 ZIP 하나로 받습니다. 모든 처리는 브라우저 안에서 이루어집니다.',
+        '제출할 페이지만 골라 PDF 한 개로 저장하거나, 쪽 범위별로 여러 파일을 만듭니다. 한 장씩 나눈 파일은 ZIP으로 한 번에 받습니다.',
     },
     en: {
       name: 'Split PDF',
       summary: 'Split one PDF into files by page range',
-      title: 'Split PDF - Split by page range or extract pages, free and without uploading',
+      title: 'Split a PDF by page range or extract selected pages',
       description:
-        'Split a PDF by page range, save every page as its own file, or extract only the pages you pick into a new PDF. Several files come as one ZIP. Everything happens inside your browser.',
+        'Pick just the pages you need and save them as one PDF. You can also split the document by range or save every page separately in a single ZIP download.',
     },
   },
   related: ['pdf/merge', 'pdf/organize'],

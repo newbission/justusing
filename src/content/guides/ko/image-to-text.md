@@ -1,6 +1,9 @@
 ---
 title: 사진·캡처에서 글자 뽑는 방법 (이미지 OCR, 잘 읽히게 찍는 요령)
 description: 사진이나 화면 캡처 속 글자를 복사할 수 있는 텍스트로 옮기는 방법과, 글자 인식이 잘 되도록 밝기·기울기·글자 크기를 맞추는 요령, 손글씨·세로쓰기처럼 잘 안 되는 경우를 설명합니다.
+preview:
+  src: ../../../assets/guides/ko/image-to-text/lines.png
+  alt: 종이 문서를 찍은 사진과 글자 인식으로 찾은 줄
 tool: image/ocr
 published: 2026-10-23
 order: 28

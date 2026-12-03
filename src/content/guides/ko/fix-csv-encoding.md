@@ -2,6 +2,9 @@
 title: CSV 파일을 엑셀에서 열면 한글이 깨지는 이유와 고치는 방법
 description: 내려받은 CSV를 엑셀에서 열었더니 한글이 媛쒖씤 같은 글자로 나오나요? UTF-8·CP949·BOM이 무엇인지, 엑셀이 CSV를 어떻게 읽는지, 파일을 고치는 방법과 엑셀에서 바로 여는 방법을 설명합니다.
 tool: text/csv-encoding
+preview:
+  src: ../../../assets/guides/ko/fix-csv-encoding/before-after.png
+  alt: CSV의 한글 이름과 상품명이 깨진 표와 인코딩을 바꿔 바르게 표시된 표
 published: 2026-10-23
 order: 28
 ---

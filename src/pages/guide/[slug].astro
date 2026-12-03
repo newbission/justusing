@@ -14,6 +14,7 @@ import { ui } from '../../i18n/ui';
 import { siteConfig } from '../../site.config';
 import { CATEGORIES } from '../../tools/categories';
 import { getTool } from '../../tools/registry';
+import { searchPreview } from '../../search-preview';
 
 export const getStaticPaths = guidePaths satisfies GetStaticPaths;
 
@@ -26,6 +27,7 @@ const t = ui(locale);
 const guides = guidesIn(locale);
 const guide = guides.find((entry) => slugOf(entry) === Astro.props.slug)!;
 const { Content } = await render(guide);
+const preview = guide.data.preview && (await searchPreview(guide.data.preview));
 const tool = getTool(guide.data.tool)!;
 const toolName = tool.text[locale].name;
 const toolHref = localizePath(tool.href, locale);
@@ -43,6 +45,7 @@ const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Article',
   headline: guide.data.title,
+  image: preview?.url,
   description: guide.data.description,
   datePublished: guide.data.published.toISOString(),
   dateModified: (guide.data.updated ?? guide.data.published).toISOString(),
@@ -55,11 +58,12 @@ const jsonLd = {
 
 <DocLayout
   title={guide.data.title}
+  {preview}
   description={guide.data.description}
   {note}
   breadcrumb={[
     { name: t.nav.home, href: localizePath('/', locale) },
-    { name: t.guide.indexTitle, href: localizePath('/guide/', locale) },
+    { name: t.nav.guides, href: localizePath('/guide/', locale) },
     {
       name: t.guide.categoryTitle(CATEGORIES[category].text[locale].name),
       href: localizePath(`/guide/${category}/`, locale),

@@ -1,6 +1,9 @@
 ---
 title: PDF에 워터마크 넣는 방법 (대외비·사본 표시)
 description: 계약서·견적서 PDF에 "대외비", "사본" 같은 글자 워터마크를 넣는 방법. 한글 글꼴 고르기, 가운데 하나와 반복 배치의 차이, 워터마크를 지우기 어렵게 하는 법을 설명합니다.
+preview:
+  src: ../../../assets/guides/ko/watermark-pdf/layouts.png
+  alt: 견본 PDF에 워터마크를 한 번 넣거나 반복 배치한 모습
 tool: pdf/watermark
 published: 2026-10-15
 updated: 2026-10-19

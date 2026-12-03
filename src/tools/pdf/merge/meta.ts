@@ -8,16 +8,16 @@ export default defineTool({
     ko: {
       name: 'PDF 합치기',
       summary: '여러 PDF를 원하는 순서로 하나로 합칩니다',
-      title: 'PDF 합치기 - 무료로 여러 PDF를 하나로, 업로드 없이',
+      title: '무료 PDF 합치기 - 필요한 페이지만 골라 원하는 순서로',
       description:
-        '여러 PDF 파일을 끌어서 순서를 정하고 하나로 합칩니다. 암호가 걸린 PDF도 암호를 넣어 합칠 수 있고, 가입·설치 없이 무료입니다. 파일은 서버로 전송되지 않습니다.',
+        '여러 PDF에서 표지나 빈 쪽을 빼고 필요한 페이지만 한 파일로 합칩니다. 저장하기 전에 쪽 순서를 미리 볼 수 있고, 문서는 기기 안에서 처리됩니다.',
     },
     en: {
       name: 'Merge PDF',
       summary: 'Combine several PDFs into one, in order',
-      title: 'Merge PDF - Combine PDF files into one for free, without uploading',
+      title: 'Merge PDFs for free and choose which pages to keep',
       description:
-        'Drag PDF files into the order you want and combine them into one. Password-protected PDFs work too once you enter the password. Free, with no sign-up or install, and your files are never sent to a server.',
+        'Combine PDFs into one file on your device. Leave out blank pages or extra covers, rearrange individual pages and preview the final order before saving.',
     },
   },
   related: ['pdf/split', 'pdf/organize'],

@@ -8,16 +8,16 @@ export default defineTool({
     ko: {
       name: 'PDF 서명 넣기',
       summary: '그리거나 올린 서명을 PDF에 넣습니다',
-      title: 'PDF 서명 넣기 - 직접 그린 서명을 PDF에, 업로드 없이',
+      title: 'PDF에 서명 넣기 - 손으로 그리거나 서명 이미지 사용',
       description:
-        '화면에 그린 서명이나 서명 이미지를 PDF 원하는 자리에 넣습니다. 서명과 파일은 브라우저 밖으로 나가지 않습니다.',
+        '손가락이나 마우스로 서명하거나 종이에 쓴 서명 사진을 골라 PDF에 넣습니다. 위치와 크기를 맞춰 한 쪽이나 모든 쪽에 적용하세요. 문서와 서명은 기기에만 남습니다.',
     },
     en: {
       name: 'Sign PDF',
       summary: 'Draw or upload a signature and place it',
-      title: 'Sign PDF - Add your handwritten signature to a PDF in your browser',
+      title: 'Sign a PDF by drawing or adding a signature image',
       description:
-        'Draw your signature or upload a signature image and place it anywhere on a PDF. Your signature and file never leave your browser.',
+        'Draw with a finger or mouse, or choose a photo of your signature. Resize it and place it on one page or every page. The PDF and signature stay on your device.',
     },
   },
   related: ['pdf/add-image', 'pdf/protect'],

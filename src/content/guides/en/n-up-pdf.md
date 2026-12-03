@@ -1,6 +1,9 @@
 ---
 title: How to print multiple PDF pages on one sheet (N-up)
 description: Put 2, 4, 6 or 9 pages of slides or handouts on each sheet and save it as a PDF. Paper orientation for each layout, text size, and how it differs from the printer setting.
+preview:
+  src: ../../../assets/guides/en/n-up-pdf/sheets.png
+  alt: Sample PDF pages arranged two or four to a sheet
 tool: pdf/n-up
 published: 2026-10-15
 updated: 2026-10-19

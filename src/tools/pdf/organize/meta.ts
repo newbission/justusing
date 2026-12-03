@@ -8,16 +8,16 @@ export default defineTool({
     ko: {
       name: 'PDF 페이지 정리',
       summary: '쪽 순서를 바꾸고 필요 없는 쪽을 뺍니다',
-      title: 'PDF 페이지 정리 - 순서 바꾸기·페이지 삭제, 무료·업로드 없이',
+      title: 'PDF 페이지 순서 바꾸기·삭제 - 미리 보며 정리하기',
       description:
-        'PDF 페이지 썸네일을 끌어 순서를 바꾸고 필요 없는 페이지를 지운 뒤 새 PDF로 저장합니다. ◀ ▶ 버튼으로도 옮길 수 있습니다. 파일은 서버로 전송되지 않습니다.',
+        '페이지 미리보기를 끌어 순서를 바꾸고 빈 쪽을 빼세요. 잘못 지운 쪽은 다시 넣을 수 있고, 정리한 문서는 새 PDF로 저장됩니다.',
     },
     en: {
       name: 'Organize PDF',
       summary: 'Reorder pages or delete unwanted ones',
-      title: 'Organize PDF - Reorder and delete pages, free and without uploading',
+      title: 'Reorder and delete PDF pages',
       description:
-        'Drag PDF page thumbnails to change their order, delete the pages you do not need and save a new PDF. The ◀ ▶ buttons move pages too. Your file is never sent to a server.',
+        'Drag the page thumbnails into order, remove pages you do not need and restore any you took out by mistake. Save the result as a new PDF on your device.',
     },
   },
   related: ['pdf/rotate', 'pdf/merge'],

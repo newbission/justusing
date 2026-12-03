@@ -1,6 +1,9 @@
 ---
 title: 휴대폰으로 찍은 서류를 PDF 한 파일로 만드는 방법
 description: 스캐너 없이 휴대폰으로 찍은 등본·영수증·과제를 제출용 PDF로 만드는 방법. 잘 찍는 요령, 쪽 크기와 여백 고르기, 여러 장 순서, 용량이 클 때 줄이는 법을 설명합니다.
+preview:
+  src: ../../../assets/guides/ko/photos-to-pdf/page-sizes.png
+  alt: 사진을 원래 비율과 용지 크기에 맞춰 PDF로 저장한 결과
 tool: pdf/from-image
 published: 2026-10-18
 updated: 2026-10-23

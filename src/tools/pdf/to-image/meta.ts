@@ -8,16 +8,16 @@ export default defineTool({
     ko: {
       name: 'PDF를 이미지로',
       summary: '쪽을 JPG·PNG 이미지로 바꿉니다',
-      title: 'PDF를 JPG·PNG 이미지로 변환 - 업로드 없이 브라우저에서',
+      title: 'PDF를 JPG·PNG로 변환 - 원하는 페이지만 이미지로 저장',
       description:
-        'PDF의 쪽을 JPG·PNG 이미지로 뽑습니다. 전체 또는 고른 쪽만, 화질을 골라 받습니다. 모든 처리는 브라우저 안에서 이루어집니다.',
+        '필요한 쪽을 골라 150 또는 300 DPI 이미지로 바꿉니다. 한 장은 JPG나 PNG로 바로 받고, 여러 장은 쪽 번호가 붙은 파일을 ZIP으로 받습니다.',
     },
     en: {
       name: 'PDF to Image',
       summary: 'Turn pages into JPG or PNG images',
-      title: 'PDF to JPG/PNG - Convert PDF pages to images in your browser',
+      title: 'Convert PDF pages to JPG or PNG at 150 or 300 DPI',
       description:
-        'Turn PDF pages into JPG or PNG images. Extract every page or only the ones you pick, in the quality you choose. Everything happens inside your browser.',
+        'Save a single PDF page as an image, or select several pages and download them in one ZIP. Choose JPG or PNG and set the resolution before converting.',
     },
   },
   related: ['pdf/extract-images', 'pdf/from-image', 'pdf/split'],

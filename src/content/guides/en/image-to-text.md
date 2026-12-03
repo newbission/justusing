@@ -1,6 +1,9 @@
 ---
 title: How to get text out of photos and screenshots (image OCR, and how to shoot for it)
 description: How to turn the text in a photo or screenshot into text you can copy, how light, tilt and text size affect recognition, and what does not work well, such as handwriting and vertical text.
+preview:
+  src: ../../../assets/guides/en/image-to-text/lines.png
+  alt: A photographed document and the lines of text detected in it
 tool: image/ocr
 published: 2026-10-23
 order: 28

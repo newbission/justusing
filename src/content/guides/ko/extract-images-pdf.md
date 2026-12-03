@@ -1,6 +1,9 @@
 ---
 title: PDF 안의 사진을 원본 화질로 꺼내는 방법
 description: PDF에 들어 있는 사진·그림을 화질 손실 없이 JPG·PNG 파일로 꺼내는 방법. 화면 캡처나 쪽 전체 저장과 무엇이 다른지, 꺼내지 못하는 경우는 언제인지 설명합니다.
+preview:
+  src: ../../../assets/guides/ko/extract-images-pdf/compare.png
+  alt: PDF 페이지에서 렌더링한 사진과 PDF에서 직접 추출한 원본 사진 비교
 tool: pdf/extract-images
 published: 2026-10-15
 updated: 2026-10-19

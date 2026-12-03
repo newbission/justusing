@@ -15,16 +15,16 @@ export default defineTool({
     ko: {
       name: '동영상 용량 줄이기',
       summary: '해상도·화질을 낮춰 동영상 용량을 줄입니다',
-      title: '동영상 용량 줄이기 - MP4 압축, 해상도·목표 용량 지정, 업로드 없이',
+      title: '동영상 용량 줄이기 - 목표 용량이나 해상도로 압축',
       description:
-        '동영상의 해상도(1080p·720p·480p)와 화질을 낮추거나 목표 용량을 정해 H.264 MP4로 다시 저장합니다. 소리는 그대로 옮깁니다. 메일·메신저 용량 제한에 맞출 때, 동영상은 서버에 올라가지 않습니다.',
+        '첨부할 동영상의 목표 용량을 MB로 입력하거나 해상도와 화질을 직접 고르세요. 저장 전에 예상 용량을 확인할 수 있고, 원본 영상은 기기에 남습니다.',
     },
     en: {
       name: 'Compress Video',
       summary: 'Make videos smaller by resolution or quality',
-      title: 'Compress video - Reduce MP4 size by resolution or target size, in your browser',
+      title: 'Compress video to a target file size or resolution',
       description:
-        'Make a video smaller by lowering its resolution (1080p, 720p, 480p) and quality, or by setting a target size, and save it as H.264 MP4. The sound is kept as it is. Great for email and chat app limits, and your video is never uploaded.',
+        'Set a target size in MB for an attachment, or choose the resolution and quality yourself. Check the estimated size before compressing the video on your device.',
     },
   },
   related: ['video/trim', 'video/extract-audio'],

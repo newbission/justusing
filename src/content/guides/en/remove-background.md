@@ -1,13 +1,16 @@
 ---
-title: How to remove a photo background (how cutouts work and how to get clean edges)
-description: How a computer separates a subject from the background, which photos work well and why hair and glass are hard, whether to download a transparent PNG or a JPG on white, and how to fix background left around the edges.
+title: How to remove a photo background and clean up the edges
+description: See how to clear the background inside a mug handle, then save the same cutout as a transparent PNG for slides or a white-background JPG for a product listing.
+preview:
+  src: ../../../assets/guides/en/remove-background/result.png
+  alt: An original mug photo beside the cutout with a transparent background
 tool: image/remove-bg
 published: 2026-10-23
-updated: 2026-10-24
+updated: 2026-12-03
 order: 29
 ---
 
-Product photos for an online store, people to place on slides, pet stickers: sometimes you need just the subject without its background. This used to mean tracing the outline by hand in a drawing program. Today a recognition model does the tracing, but knowing how it works makes it easy to tell which photos will work and how to fix the result.
+A product photo that looks fine on a white page can leave a white rectangle on a colored slide. Save a transparent PNG for the slide, or choose a white-background JPG if your store listing calls for one. Follow the mug example below to clean up the small patch of background inside the handle.
 
 ## How a computer separates subject and background
 

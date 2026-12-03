@@ -1,6 +1,9 @@
 ---
 title: PDF 용량 줄이는 방법 (업로드 없이)
 description: 메일 첨부·제출 용량 제한에 걸린 PDF를 줄이는 방법. PDF가 왜 큰지, 어떤 단계를 고르면 되는지, 줄지 않을 때는 어떻게 하는지 설명합니다.
+preview:
+  src: ../../../assets/guides/ko/compress-pdf/levels.png
+  alt: PDF 속 풍경 사진을 세 가지 압축 단계로 비교한 그림
 tool: pdf/compress
 published: 2026-10-15
 updated: 2026-10-19

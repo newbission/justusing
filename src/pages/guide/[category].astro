@@ -8,7 +8,7 @@ import type { GetStaticPaths } from 'astro';
 import DocLayout from '../../layouts/DocLayout.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import GuideCards from '../../components/GuideCards.astro';
-import { guideCategoryPaths, guideSectionsIn } from '../../guides';
+import { guideCategoryPaths, guideSectionsIn, listSearchPreview } from '../../guides';
 import { localeOf, localizePath } from '../../i18n/locales';
 import { ui } from '../../i18n/ui';
 import { CATEGORIES, type CategoryId } from '../../tools/categories';
@@ -30,9 +30,10 @@ const description = t.guide.categoryDescription(name);
 <DocLayout
   {title}
   {description}
+  preview={await listSearchPreview(locale, category)}
   breadcrumb={[
     { name: t.nav.home, href: localizePath('/', locale) },
-    { name: t.guide.indexTitle, href: localizePath('/guide/', locale) },
+    { name: t.nav.guides, href: localizePath('/guide/', locale) },
     { name: title },
   ]}
 >

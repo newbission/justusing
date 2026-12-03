@@ -1,6 +1,9 @@
 ---
 title: How to hide personal info in a photo (choosing mosaic, blur or black out)
 description: Which to choose when hiding license plates, phone numbers or faces in a photo, why blur and fine mosaic can be recovered, and what to check before you post the hidden photo.
+preview:
+  src: ../../../assets/guides/en/hide-info-in-photo/compare.png
+  alt: The same license plate pixelated, blurred, and covered with a solid block
 tool: image/mosaic
 published: 2026-10-23
 updated: 2026-10-24

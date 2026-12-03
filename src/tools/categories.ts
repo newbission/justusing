@@ -21,13 +21,15 @@ export const CATEGORIES = {
     text: {
       ko: {
         name: 'PDF',
-        title: '무료 PDF 도구 모음 - 합치기·나누기·압축·변환, 업로드 없이',
-        description: 'PDF를 업로드 없이 보고, 합치고, 나누고, 고치고, 변환하는 도구',
+        title: '무료 PDF 도구 - 합치기, 페이지 나누기, 용량 줄이기',
+        description:
+          '제출할 PDF를 하나로 합치거나 필요한 페이지만 골라 저장하세요. 파일이 너무 크면 압축할 수 있습니다. 문서를 서버에 올리지 않고 브라우저에서 작업합니다.',
       },
       en: {
         name: 'PDF',
-        title: 'Free PDF tools - Merge, split, compress and convert PDFs without uploading',
-        description: 'View, merge, split, edit and convert PDFs without uploading them',
+        title: 'Free PDF tools to merge, split and compress files',
+        description:
+          'Combine documents into one PDF, save selected pages or compress a file for email. Work right in your browser without uploading your documents.',
       },
     },
     /** 순서가 곧 화면 순서다. 도구는 meta.ts의 section으로 들어간다 */
@@ -44,15 +46,15 @@ export const CATEGORIES = {
     text: {
       ko: {
         name: '이미지',
-        title: '무료 이미지 도구 모음 - 사진 압축·크기 조절·변환·증명사진, 업로드 없이',
+        title: '무료 이미지 도구 - 사진 용량 줄이기, 크기 조절, HEIC 변환',
         description:
-          '이미지를 업로드 없이 줄이고, 정한 용량에 맞추고, 크기를 바꾸고, 변환하고(아이폰 HEIC 포함), 글자를 뽑고, 이어 붙이고, 자르고 돌리고, 모자이크로 가리고, 배경을 지우고, 증명사진으로 맞추고, 위치 정보를 지우는 도구',
+          '제출할 사진을 200KB 이하로 줄이거나 아이폰 HEIC 사진을 JPG로 바꾸세요. 원본을 업로드하지 않고 배경을 지우거나 증명사진 크기에 맞출 수도 있습니다.',
       },
       en: {
         name: 'Image',
-        title: 'Free image tools - Compress, resize and convert photos without uploading',
+        title: 'Free image tools to resize photos and convert HEIC to JPG',
         description:
-          'Compress, fit to a file size, resize, convert (including iPhone HEIC), extract text, stitch, crop, rotate, pixelate, remove backgrounds, make ID photos and remove location data without uploading',
+          'Fit a photo under a 200 KB limit, convert an iPhone HEIC image to JPG or remove a background. Edit and save your photos without uploading them.',
       },
     },
     sections: {
@@ -66,15 +68,15 @@ export const CATEGORIES = {
     text: {
       ko: {
         name: '텍스트·CSV',
-        title: '무료 텍스트·CSV 도구 - CSV 한글 깨짐 고치기, 업로드 없이',
+        title: '무료 CSV 도구 - 엑셀 한글 깨짐 해결과 UTF-8 변환',
         description:
-          'CSV·TXT 같은 글자 파일을 업로드 없이 고치는 도구. 엑셀에서 깨지는 한글을 바로잡습니다',
+          '엑셀에서 CSV를 열면 한글이 깨지나요? 변환 전후를 미리 보고 엑셀용 UTF-8 파일로 저장하세요. 표의 내용은 내 기기에 남습니다.',
       },
       en: {
         name: 'Text & CSV',
-        title: 'Free text and CSV tools - Fix garbled CSV text without uploading',
+        title: 'Free CSV tools to fix text encoding in Excel',
         description:
-          'Fix text files such as CSV and TXT without uploading them, including text that shows up garbled in Excel',
+          'Fix accented names and other garbled text in a CSV. Compare the original with a preview, then save an Excel-ready UTF-8 copy without uploading your data.',
       },
     },
     sections: {
@@ -85,15 +87,15 @@ export const CATEGORIES = {
     text: {
       ko: {
         name: '동영상',
-        title: '무료 동영상 도구 - 동영상 자르기·용량 줄이기·GIF 만들기·소리 추출, 업로드 없이',
+        title: '무료 동영상 도구 - MP4 자르기, 용량 줄이기, GIF 만들기',
         description:
-          '동영상을 업로드 없이 자르고, 용량을 줄이고, GIF로 만들고, 장면을 사진으로 저장하고, 소리만 뽑는 도구. 이 기기 안에서 처리합니다',
+          'MP4의 앞뒤를 자르거나 공유하기 좋은 크기로 줄이세요. 원하는 장면을 GIF로 만들거나 소리만 따로 저장할 수 있습니다. 동영상은 서버에 전송되지 않습니다.',
       },
       en: {
         name: 'Video',
-        title: 'Free video tools - Trim, compress, make GIFs and extract audio without uploading',
+        title: 'Free video tools to trim MP4s, compress clips and make GIFs',
         description:
-          'Trim videos, make them smaller, turn them into GIFs, save frames as images and extract the audio without uploading. Everything runs on this device',
+          'Trim the start or end of an MP4, make a clip small enough to share, or save a scene as a GIF. You can also extract just the audio. Your videos stay on your device.',
       },
     },
     sections: {

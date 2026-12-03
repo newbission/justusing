@@ -1,6 +1,9 @@
 ---
 title: PDF 한 장에 여러 쪽 모아 인쇄하는 방법 (2쪽·4쪽 모아찍기)
 description: 강의 슬라이드나 긴 자료를 종이 한 장에 2쪽·4쪽·6쪽·9쪽씩 모아 PDF로 저장하는 방법. 쪽 수별 종이 방향, 글자 크기, 프린터의 모아찍기와 다른 점을 설명합니다.
+preview:
+  src: ../../../assets/guides/ko/n-up-pdf/sheets.png
+  alt: 여러 PDF 쪽을 한 장에 두 쪽씩 또는 네 쪽씩 배치한 견본
 tool: pdf/n-up
 published: 2026-10-15
 updated: 2026-10-19

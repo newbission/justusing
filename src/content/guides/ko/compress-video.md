@@ -1,6 +1,9 @@
 ---
 title: 동영상 용량 줄이는 방법 - 해상도와 비트레이트로 이해하기
 description: 휴대폰 동영상이 메일·메신저 용량 제한에 걸릴 때 화질은 지키면서 줄이는 방법. 동영상 용량이 무엇으로 정해지는지, 해상도를 낮추면 왜 많이 줄어드는지, 목표 용량을 어떻게 계산하는지 설명합니다.
+preview:
+  src: ../../../assets/guides/ko/compress-video/sizes.png
+  alt: 서로 다른 해상도로 압축한 영상에서 같은 시점의 돛단배
 tool: video/compress
 published: 2026-10-23
 order: 29

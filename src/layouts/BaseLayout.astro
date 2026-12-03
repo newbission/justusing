@@ -24,18 +24,26 @@ import AdsScript from '../components/AdsScript.astro';
 import AdblockNotice from '../components/AdblockNotice.astro';
 import siteFontBase from '../styles/fonts/site-base.woff2?url';
 import siteFontCore from '../styles/fonts/site-core.woff2?url';
+import type { SearchPreview } from '../search-preview';
 
 interface Props {
-  /** 페이지 제목. 없으면 사이트명만 쓴다 (홈). */
+  /** 페이지 제목. 없으면 사이트명만 쓴다. */
   title?: string;
   /** 검색 결과에 나오는 설명. 없으면 사이트 설명을 쓴다. */
   description?: string;
+  preview?: SearchPreview;
 }
 
 const locale = localeOf(Astro.url.pathname);
 const { title, description = siteConfig.text[locale].description } = Astro.props;
 const fullTitle = title ? `${title} - ${siteConfig.name}` : siteConfig.name;
 const canonical = new URL(Astro.url.pathname, Astro.site);
+const preview = Astro.props.preview ?? {
+  url: new URL('/og.png', Astro.site).href,
+  width: 1200,
+  height: 630,
+  alt: siteConfig.name,
+};
 // 같은 페이지의 다른 언어판. 모든 바깥 페이지는 모든 언어로 있다
 const path = withoutLocale(Astro.url.pathname);
 const alternates = LOCALES.map((other) => ({
@@ -62,6 +70,7 @@ const preloadFonts = locale === DEFAULT_LOCALE ? [siteFontBase, siteFontCore] : 
       <link rel="preload" href={href} as="font" type="font/woff2" crossorigin />
     ))}
     <meta name="description" content={description} />
+    <meta name="robots" content="max-image-preview:large" />
     <link rel="canonical" href={canonical} />
     <!-- 검색엔진에 같은 페이지의 다른 언어판을 알린다 -->
     {alternates.map((alt) => (
@@ -87,10 +96,10 @@ const preloadFonts = locale === DEFAULT_LOCALE ? [siteFontBase, siteFontCore] : 
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={LOCALE_INFO[locale].ogLocale} />
-    <meta property="og:image" content={new URL('/og.png', Astro.site).href} />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content={siteConfig.name} />
+    <meta property="og:image" content={preview.url} />
+    <meta property="og:image:width" content={String(preview.width)} />
+    <meta property="og:image:height" content={String(preview.height)} />
+    <meta property="og:image:alt" content={preview.alt} />
     <meta name="twitter:card" content="summary_large_image" />
     <Analytics />
     <AdsScript />

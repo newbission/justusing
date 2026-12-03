@@ -8,16 +8,16 @@ export default defineTool({
     ko: {
       name: '증명사진 만들기',
       summary: '얼굴을 찾아 여권 사진 규격으로 자릅니다',
-      title: '증명사진 만들기 - 여권·주민등록증 사진 규격 3.5×4.5 맞추기, 업로드 없이',
+      title: '증명사진 만들기 - 여권 사진 크기로 잘라 413×531 JPG 저장',
       description:
-        '찍어 둔 사진에서 얼굴을 찾아 여권 사진 규격(3.5×4.5cm, 머리 길이 3.2~3.6cm)에 맞게 자르고 기울기를 바로잡습니다. 배경색도 바꿀 수 있고, 온라인 제출용 413×531 JPG로 받습니다. 사진은 서버에 올라가지 않습니다.',
+        '얼굴 위치와 기울기를 맞춰 사진을 한국 여권·주민등록증 사진 크기로 자릅니다. 온라인 제출용 413×531픽셀 JPG와 인화용 600 DPI 파일 중 필요한 것을 고르세요.',
     },
     en: {
       name: 'ID Photo Maker',
       summary: 'Crop a photo to Korean passport size',
-      title: 'ID photo maker - Crop a photo to 35×45 mm passport size in your browser',
+      title: 'Korean passport photo maker for 35 × 45 mm photos',
       description:
-        'Find the face in a photo and crop it to the Korean passport photo size (35×45 mm, head 32–36 mm), straightening any tilt. You can also change the background color. Download a 413×531 JPG for online applications. Your photo is never uploaded.',
+        'Crop and straighten your photo using the face guide. Save a 413 × 531 pixel JPG for online applications or a 600 DPI file for printing.',
     },
   },
   related: ['image/resize', 'image/compress', 'pdf/from-image'],

@@ -1,6 +1,9 @@
 ---
 title: PDF 여백 잘라서 휴대폰·태블릿에서 크게 보기
 description: 여백이 넓은 논문·전자책 PDF를 휴대폰이나 태블릿에서 읽기 좋게 여백을 잘라 내는 방법. 모든 쪽과 이 쪽만의 차이, 잘라 낸 부분이 파일에 남는 이유, 인쇄할 때 주의할 점을 설명합니다.
+preview:
+  src: ../../../assets/guides/ko/crop-pdf-margins/before-after.png
+  alt: 같은 문서를 PDF 여백 자르기 전후로 나란히 놓은 모습
 tool: pdf/crop
 published: 2026-10-18
 updated: 2026-10-19

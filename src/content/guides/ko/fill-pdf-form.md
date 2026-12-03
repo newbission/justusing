@@ -1,6 +1,9 @@
 ---
 title: PDF 신청서 입력 칸에 한글로 적고 저장하는 방법
 description: 입력 칸이 있는 PDF 신청서·계약서를 프로그램 설치 없이 채우는 방법. 한글이 사라지는 이유와 해결, 받는 사람이 고칠 수 없게 굳히는 방법을 설명합니다.
+preview:
+  src: ../../../assets/guides/ko/fill-pdf-form/filled.png
+  alt: 이름과 연락처를 입력하고 동의 칸에 표시한 견본 PDF 양식
 tool: pdf/fill-form
 published: 2026-10-15
 updated: 2026-10-19

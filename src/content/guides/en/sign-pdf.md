@@ -1,6 +1,9 @@
 ---
 title: How to sign a PDF (no printer needed)
 description: Add a handwritten signature to a contract or consent form PDF. Drawing with a mouse or finger, using a photo of a paper signature, signing every page, and how this differs from a digital signature.
+preview:
+  src: ../../../assets/guides/en/sign-pdf/signed.png
+  alt: A handwritten signature placed in the author field of a sample PDF report
 tool: pdf/sign
 published: 2026-10-15
 updated: 2026-10-19

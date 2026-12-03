@@ -16,14 +16,14 @@ export default defineTool({
       summary: '아이폰 HEIC 사진을 JPG로 바꿉니다',
       title: 'HEIC JPG 변환 - 아이폰 사진을 JPG로, 업로드 없이',
       description:
-        '아이폰에서 찍은 HEIC·HEIF 사진을 JPG(또는 PNG·WebP)로 바꿉니다. 크롬·엣지·Safari 어디서나 여러 장을 한 번에 바꾸고 ZIP으로 받을 수 있습니다. 사진은 서버에 올라가지 않습니다.',
+        '윈도우에서 열리지 않는 아이폰 HEIC·HEIF 사진을 JPG로 바꿉니다. 여러 장을 한 번에 변환해 ZIP으로 받거나, 필요한 사진만 따로 저장하세요. 사진은 내 기기에서 처리됩니다.',
     },
     en: {
       name: 'HEIC to JPG',
       summary: 'Convert iPhone HEIC photos to JPG',
-      title: 'HEIC to JPG - Convert iPhone photos in your browser, no upload',
+      title: 'HEIC to JPG converter for iPhone photos',
       description:
-        'Convert HEIC and HEIF photos from an iPhone to JPG, PNG or WebP. Works in Chrome, Edge and Safari, converts many photos at once and downloads them as a ZIP. Your photos are never uploaded.',
+        'Turn HEIC or HEIF photos into JPGs you can open on Windows or attach to a form. Convert a batch on your device and save individual photos or one ZIP.',
     },
   },
   related: ['image/convert', 'pdf/from-image', 'image/compress'],

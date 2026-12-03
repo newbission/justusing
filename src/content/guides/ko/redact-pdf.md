@@ -1,6 +1,9 @@
 ---
 title: PDF 개인정보 가리기, 검은 상자만으로는 안 되는 이유
 description: PDF에서 이름·주민번호·전화번호를 가릴 때 검은 사각형만 덮으면 밑의 글자가 그대로 남습니다. 가린 글자를 파일에서 완전히 지우는 방법과 확인하는 방법을 설명합니다.
+preview:
+  src: ../../../assets/guides/ko/redact-pdf/before-after.png
+  alt: 견본 문서에서 개인정보 세 곳을 검은 상자로 가리기 전과 후
 tool: pdf/redact
 published: 2026-10-15
 updated: 2026-10-19
