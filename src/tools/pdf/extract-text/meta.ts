@@ -10,7 +10,7 @@ export default defineTool({
       summary: '글자를 뽑아 TXT로 받거나 복사합니다',
       title: 'PDF 텍스트 추출 - 필요한 글자 복사·전체 TXT 저장',
       description:
-        'PDF에서 선택할 수 있는 글자를 한 화면에 모읍니다. 필요한 문단만 복사하거나 쪽 구분을 담은 TXT 파일로 전체 내용을 저장하세요.',
+        'PDF에서 선택할 수 있는 글자를 한 화면에 모아 보여 줍니다. 필요한 문단만 복사하거나 쪽 구분을 담은 TXT 파일로 전체 내용을 저장하세요.',
     },
     en: {
       name: 'PDF to Text',
